@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.table { @apply w-full border-separate border-spacing-y-2; }
+.card  { @apply rounded-2xl bg-white shadow p-4; }
+.badge { @apply inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs font-medium; }
